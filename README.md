@@ -176,7 +176,4 @@ The default model is trained on ~20 methods across FaceForensics++, Celeb-DF, DF
 ## Authors 
 
 - **[M Kiran Kumar](https://github.com/M6839)** — *Initial work & Maintenance*
-
-
-
-
+- **[G Durga Prasad](https://github.com/gangundidp)** - *Contributor*

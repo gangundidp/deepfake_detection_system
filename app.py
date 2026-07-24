@@ -203,8 +203,8 @@ elif selected == 'Credit':
     st.markdown("# Team Members") 
     im1="kiran.jpg" 
     t1="#### **M.Kiran Kumar**"                                                                                                    
-    im2="phani.jpg" 
-    t2="#### **G.Phaneendra**" 
+    im2="dp.png" 
+    t2="#### **G.Durga Prasad**" 
     im3="kalyan.jpg" 
     t3="#### **G.Kalyan** "
     cont(im1,t1,im2,t2,im3,t3) 
